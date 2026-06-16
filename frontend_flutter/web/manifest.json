@@ -1,0 +1,11 @@
+{
+    "name": "Marketplace de Atas",
+    "short_name": "Marketplace",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#1565C0",
+    "theme_color": "#1565C0",
+    "description": "MVP Marketplace de Atas de Registro de Preços",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false
+}

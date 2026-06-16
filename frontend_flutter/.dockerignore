@@ -1,0 +1,12 @@
+build/
+.dart_tool/
+.packages
+.idea/
+*.iml
+android/.gradle/
+android/app/build/
+ios/
+macos/
+windows/
+linux/
+.git/
